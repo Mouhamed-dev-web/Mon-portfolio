@@ -10,5 +10,4 @@ export type SocialLink = {
 export const socialLinks: SocialLink[] = [
   { label: "GitHub", href: "https://github.com/Mouhamed-dev-web/", icon: Github },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/mouhamed-niang2209/", icon: Linkedin },
-  { label: "Twitter", href: "https://twitter.com/", icon: Twitter },
 ];
