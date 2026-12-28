@@ -17,7 +17,7 @@ export const processSteps: ProcessStep[] = [
   },
   {
     number: "03",
-    title: "Development",
+    title: "Developpeur ",
     description: "Développement front-end et back-end, intégration, tests.",
   },
   {

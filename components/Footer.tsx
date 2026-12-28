@@ -9,7 +9,7 @@ export function Footer() {
           <p className="font-display text-lg text-ink-primary">
             Mouhamed<span className="text-accent">.dev</span>
           </p>
-          <p className="text-xs text-ink-secondary">Full-Stack Developer</p>
+          <p className="text-xs text-ink-secondary">Developpeur Full-Stack </p>
         </div>
 
         <nav className="flex flex-wrap justify-center gap-4">
@@ -40,7 +40,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-border px-6 py-4 text-center text-xs text-ink-secondary md:px-8">
-        Designed &amp; Built by Mouhamed Niang — © {new Date().getFullYear()}
+        Designe &amp; Fait par Mouhamed Niang — © {new Date().getFullYear()}
       </div>
     </footer>
   );

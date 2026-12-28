@@ -4,8 +4,8 @@ export type Stat = {
 };
 
 export const stats: Stat[] = [
-  { value: "3+", label: "Years experience" },
-  { value: "20+", label: "Projects completed" },
+  { value: "3+", label: "Annee d'experience" },
+  { value: "08+", label: "Projects complet" },
   { value: "8+", label: "Technologies" },
-  { value: "100%", label: "Client satisfaction" },
+  { value: "100%", label: "Satisfaction du client" },
 ];

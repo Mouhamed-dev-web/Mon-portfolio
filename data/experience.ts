@@ -9,7 +9,7 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     year: "2026",
-    role: "Full-Stack Developer",
+    role: " Developpeur Full-Stack",
     company: "Freelance",
     description:
       "Conception et développement d'applications web complètes pour des clients locaux : e-commerce, SaaS de gestion, sites vitrines.",
@@ -17,7 +17,7 @@ export const experience: Experience[] = [
   },
   {
     year: "2025",
-    role: "Backend Developer",
+    role: "Developpeur Backend ",
     company: "Freelance",
     description:
       "Développement d'APIs REST, architecture de bases de données et systèmes métier pour plusieurs projets clients.",
@@ -25,7 +25,7 @@ export const experience: Experience[] = [
   },
   {
     year: "2024",
-    role: "Junior Developer",
+    role: "Developpeur Junior",
     company: "Freelance",
     description:
       "Premiers projets web complets : sites vitrines, intégrations front-end, prise en main de l'écosystème full-stack.",

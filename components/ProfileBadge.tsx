@@ -140,7 +140,7 @@ export function ProfileBadge() {
               <p className="font-display text-xl font-semibold leading-tight text-[#0f2a7a]">
                 Mouhamed Niang
               </p>
-              <p className="text-sm font-medium text-cta">Full-Stack Developer</p>
+              <p className="text-sm font-medium text-cta">developpeur Full-Stack</p>
               <p className="mt-2 flex items-center gap-1.5 text-[11px] text-slate-500">
                 <span className="relative flex h-2 w-2">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#5b8cff] opacity-60" />

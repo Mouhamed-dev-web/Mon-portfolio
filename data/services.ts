@@ -9,17 +9,17 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: "Web Development",
+    title: "Developpement Web",
     description: "Création d'applications web modernes et performantes.",
     icon: Code2,
   },
   {
-    title: "Backend Development",
+    title: "Developpement Backend",
     description: "APIs, architecture serveur, bases de données et systèmes métier.",
     icon: Server,
   },
   {
-    title: "Full-Stack Development",
+    title: "Developpeur Full-Stack",
     description: "Développement complet d'applications web, du schéma de données à l'interface.",
     icon: Layers,
   },

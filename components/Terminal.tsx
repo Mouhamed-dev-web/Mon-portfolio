@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 
 const lines = [
   "$ whoami",
-  "Mouhamed Niang — Full-Stack Developer",
+  "Mouhamed Niang — Developpeur Full-Stack",
   "",
   "$ skills",
   "Full-Stack, Backend, DevOps",

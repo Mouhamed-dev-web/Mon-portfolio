@@ -8,7 +8,7 @@ import { ProfileBadge } from "@/components/ProfileBadge";
 import { stats } from "@/data/stats";
 import { socialLinks } from "@/data/socials";
 
-const roles = ["Full-Stack Developer", "Backend Developer", "Frontend Developer"];
+const roles = ["Developpeur Full-Stack ", " Developpeur Backend ", "Developpeur Frontend"];
 
 export function Hero() {
   const role = useTypewriter(roles);
@@ -26,7 +26,7 @@ export function Hero() {
             transition={{ delay: 0.1, duration: 0.5 }}
             className="mb-1 text-ink-secondary"
           >
-            Hello, I&rsquo;m
+            Hello, Je suis 
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 12 }}
@@ -37,7 +37,7 @@ export function Hero() {
             Mouhamed Niang
           </motion.h1>
           <p className="mb-4 text-xl">
-            <span className="text-ink-secondary">And I&rsquo;m a </span>
+            <span className="text-ink-secondary">Et je suis un</span>
             <span className="font-medium text-accent">{role}</span>
             <span className="animate-pulse text-accent">|</span>
           </p>
@@ -71,7 +71,7 @@ export function Hero() {
               Voir mes projets
             </Button>
             <Button href="#contact" variant="ghost">
-              Contact Me
+              Contactez moi
             </Button>
           </div>
         </div>
