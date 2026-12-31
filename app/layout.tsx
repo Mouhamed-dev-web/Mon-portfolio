@@ -1,6 +1,8 @@
+
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
+
 import { ThemeScript } from "@/components/ThemeScript";
 import { Navbar } from "@/components/Navbar";
 
@@ -8,18 +10,15 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-display",
   weight: ["500", "700"],
+  display: "swap",
 });
+
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-body",
   weight: ["400", "500", "600"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  weight: ["400", "500"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -46,10 +45,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="fr" className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}>
+    <html
+      lang="fr"
+      className={`${spaceGrotesk.variable} ${inter.variable}`}
+    >
       <head>
         <ThemeScript />
       </head>
+
       <body>
         <a
           href="#main-content"
@@ -57,8 +60,12 @@ export default function RootLayout({
         >
           Aller au contenu
         </a>
+
         <Navbar />
-        <main id="main-content">{children}</main>
+
+        <main id="main-content">
+          {children}
+        </main>
       </body>
     </html>
   );

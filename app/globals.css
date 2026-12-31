@@ -22,6 +22,10 @@
   --border-strong: rgba(245, 245, 240, 0.15);
 }
 
+:root {
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
 [data-theme="light"] {
   --bg-primary: #f4f7ff;
   --bg-secondary: #ffffff;
